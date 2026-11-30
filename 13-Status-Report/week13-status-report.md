@@ -24,7 +24,7 @@ When delivering an incomplete status report or an optimistic report, the project
 | Dimension | Rating | Basis for Rating |
 |---|---|---|
 | Schedule | Amber | The team completed two of three Sprint 7 goals, as integration testing for the insurance eligibility interface is nine days behind. The team has a recovery plan to stay on track for the original launch date by moving the provider mobile schedule view to post-launch. Leadership needs to approve this scope change so the team can proceed. |
-| Budget | Red ] | The total amount spent is $1,062,000 which exceed the amount planned to spend which was $64,000 it was due to lack of vendor support. There is $418,000 dollars to cover for the remaining last three sprints and more money will be needed. Leadership must be notified and approve extra funds or reduce the sprints so the team finish the project on time.  |
+| Budget | Red | The total amount spent is $1,062,000 which exceed the amount planned to spend which was $64,000 it was due to lack of vendor support. There is $418,000 dollars to cover for the remaining last three sprints and more money will be needed. Leadership must be notified and approve extra funds or reduce the sprints so the team finish the project on time.  |
 | Scope | Amber | SMS appointment reminders and Spanish language intake screens were signed off on time as scheduled. However, leadership approval to push the pending provider mobile schedule view past go live need to de done in order to avoid delays. |
 | Risk | Red | Risk R-04, Clinic staff training during flu season moved from medium to high because training now overlaps with peak patient visits, threatening clinic daily operations. Paired with incomplete vendor documentation lacking sample payloads and a business analyst leaving two weeks early the backup plans are not sufficient. Dr. Angela Torres and Marcus Webb need to approve protected training hours for clinic staff and replace the departing analyst in order to protect business daily operations. |
 
@@ -72,8 +72,6 @@ Approve recovery plan: Marcub Webb need s to approve pushin the provider mobile 
 - **Project Phase:** Monitoring and Control
 - **What Happened:** A business analyst left the the RCHN project two weeks early during Sprint 7 without a transition buffer, while key operational stakeholders (Clinic Site Managers and CMO Dr. Angela Torres) were added late to executive reporting loop leaving the team understaffed right as testing delays and training conflicts peaked. 
 - **Recommendation for Future Projects:** Hold bi-weekly resource and stakeholder audits during Monitoring and Control to confirm that key staff roll-off dates  with sprint milestones and that operational site leaders are included in status updates before testing begins.
-
-[Repeat this pattern for any additional entries.]
 
 ---
 
